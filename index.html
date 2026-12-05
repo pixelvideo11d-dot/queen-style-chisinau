@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Queen Style — маникюр и педикюр в Кишинёве</title>
+  <meta name="description" content="Салон маникюра и педикюра Queen Style в Кишинёве: гель-лак, наращивание, педикюр, мужской маникюр и дизайн. Ежедневно 10:00–20:00, str. Pandurilor 42.">
+  <meta name="theme-color" content="#8E1A44">
+  <meta property="og:title" content="Queen Style — маникюр и педикюр в Кишинёве">
+  <meta property="og:description" content="Гель-лак, наращивание, педикюр и дизайн ногтей. Ежедневно 10:00–20:00, str. Pandurilor 42.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%238E1A44'/%3E%3Cpath d='M14 44l-2-22 12 9 8-15 8 15 12-9-2 22z' fill='%23F6E7D8'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Netlify Identity: нужен, чтобы ссылки-приглашения в админку /admin работали -->
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== Шапка ===== -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="Queen Style">
+        <svg class="logo__crown" viewBox="0 0 48 32" aria-hidden="true"><path d="M4 28L1 6l11 8 12-13 12 13 11-8-3 22z" fill="currentColor"/></svg>
+        <span class="logo__text" data-setting="salonName">Queen Style</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#prices" data-t="navServices">Прайс</a>
+        <a href="#masters" data-t="navMasters">Мастера</a>
+        <a href="#courses" data-t="navCourses">Курсы</a>
+        <a href="#booking" data-t="navBooking">Запись</a>
+        <a href="#contacts" data-t="navContacts">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" class="lang__btn" data-lang="ro">RO</button>
+          <button type="button" class="lang__btn is-active" data-lang="ru">RU</button>
+        </div>
+        <a class="header__phone" href="tel:+37379727552" data-phone-link>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z" fill="currentColor"/></svg>
+          <span data-setting="phone">+373 79 727 552</span>
+        </a>
+        <button type="button" class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="badge"><span class="status-dot" id="statusDot"></span><span data-t="heroBadge">Ногтевая студия в Кишинёве</span></span>
+          <h1 class="hero__title" data-t="heroTitle">Ухоженные руки — королевский стиль</h1>
+          <p class="hero__subtitle" data-t="heroSubtitle">Маникюр, педикюр, наращивание и дизайн ногтей. Стерильные инструменты, профессиональные материалы и мастера, которым доверяют.</p>
+          <div class="hero__buttons">
+            <a href="#booking" class="btn btn--primary" data-t="heroCta">Записаться онлайн</a>
+            <a href="#prices" class="btn btn--ghost" data-t="heroPriceCta">Смотреть прайс</a>
+          </div>
+          <ul class="hero__facts">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 10.4l3.3 2-.8 1.3L11 13V7h2z" fill="currentColor"/></svg>
+              <span><span data-t="hoursText">Ежедневно 10:00–20:00</span> · <b id="openStatus"></b></span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 00-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6a2.5 2.5 0 010 5.5z" fill="currentColor"/></svg>
+              <span data-t="address">str. Pandurilor 42, MD-2002, Кишинёв</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" id="heroVisual" aria-hidden="true">
+          <div class="hero__card">
+            <svg class="hero__crown" viewBox="0 0 48 32"><path d="M4 28L1 6l11 8 12-13 12 13 11-8-3 22z" fill="currentColor"/></svg>
+            <div class="hero__brand">Queen Style</div>
+            <div class="hero__tag">nails · manicure · pedicure</div>
+            <div class="hero__swatches">
+              <span style="--c:#8E1A44"></span><span style="--c:#C24D6E"></span><span style="--c:#E8B4B8"></span><span style="--c:#F3D9C9"></span><span style="--c:#5A0F2C"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Преимущества ===== -->
+    <section class="section section--soft" id="advantages">
+      <div class="container">
+        <h2 class="section__title" data-t="advantagesTitle">Почему выбирают Queen Style</h2>
+        <div class="advantages" id="advantagesList"></div>
+      </div>
+    </section>
+
+    <!-- ===== Прайс ===== -->
+    <section class="section" id="prices">
+      <div class="container">
+        <h2 class="section__title" data-t="priceTitle">Услуги и цены</h2>
+        <p class="section__subtitle" data-t="priceSubtitle">Нажмите на услугу — она сразу подставится в форму записи.</p>
+
+        <div class="tabs" role="tablist" id="priceTabs"></div>
+        <div class="price-panel" id="pricePanel" role="tabpanel" aria-live="polite"></div>
+        <p class="price-note" data-t="priceNote">Цены указаны в молдавских леях (MDL).</p>
+      </div>
+    </section>
+
+    <!-- ===== Мастера ===== -->
+    <section class="section section--soft" id="masters">
+      <div class="container">
+        <h2 class="section__title" data-t="mastersTitle">Наши мастера</h2>
+        <p class="section__subtitle" data-t="mastersSubtitle">Внимательные, аккуратные и влюблённые в своё дело.</p>
+        <div class="masters" id="mastersList"></div>
+      </div>
+    </section>
+
+    <!-- ===== Галерея (показывается, если в CMS добавлены фото) ===== -->
+    <section class="section" id="gallery" hidden>
+      <div class="container">
+        <h2 class="section__title" data-t="galleryTitle">Наши работы</h2>
+        <div class="gallery" id="galleryList"></div>
+      </div>
+    </section>
+
+    <!-- ===== Курсы маникюра от владелицы ===== -->
+    <section class="section section--soft" id="courses">
+      <div class="container">
+        <div class="courses">
+          <div class="courses__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3L1 9l11 6 9-4.9V17h2V9L12 3zM5 13.2v4L12 21l7-3.8v-4L12 17l-7-3.8z" fill="currentColor"/></svg>
+          </div>
+          <div class="courses__body">
+            <span class="courses__badge" data-t="coursesBadge">Обучение</span>
+            <h2 class="courses__title" data-t="coursesTitle">Курсы маникюра</h2>
+            <p class="courses__text" data-t="coursesText">Владелица сети Queen Style Laura Sevciuk проводит курсы по маникюру. Программа, ближайшие даты и стоимость обучения — в её Instagram.</p>
+          </div>
+          <a class="btn btn--primary courses__btn" href="https://www.instagram.com/laura_sevciuk/" target="_blank" rel="noopener" data-courses-link>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0 8.2a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4zM17.3 5.5a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4zM12 3.8c2.7 0 3 0 4 .06 2.7.12 4 1.4 4.1 4.1.05 1 .06 1.4.06 4s0 3-.06 4c-.12 2.7-1.4 4-4.1 4.1-1 .05-1.4.06-4 .06s-3 0-4-.06c-2.7-.12-4-1.4-4.1-4.1C3.8 15 3.8 14.7 3.8 12s0-3 .06-4C4 5.3 5.3 4 8 3.9c1-.05 1.3-.06 4-.06zM12 2C9.3 2 8.9 2 7.9 2.06 4.3 2.2 2.2 4.3 2.06 7.9 2 8.9 2 9.3 2 12s0 3.1.06 4.1c.16 3.6 2.2 5.6 5.8 5.8 1 .05 1.4.06 4.1.06s3.1 0 4.1-.06c3.6-.16 5.6-2.2 5.8-5.8.05-1 .06-1.4.06-4.1s0-3.1-.06-4.1C21.8 4.3 19.7 2.2 16.1 2.06 15.1 2 14.7 2 12 2z" fill="currentColor"/></svg>
+            <span data-t="coursesBtn">Узнать о курсах</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Запись ===== -->
+    <section class="section section--accent" id="booking">
+      <div class="container booking">
+        <div class="booking__intro">
+          <h2 class="section__title section__title--left" data-t="bookingTitle">Онлайн-запись</h2>
+          <p data-t="bookingSubtitle">Оставьте заявку — администратор перезвонит и подтвердит время.</p>
+          <p class="booking__or" data-t="orContact">или свяжитесь с нами напрямую</p>
+          <div class="contact-buttons">
+            <a class="btn btn--light" href="tel:+37379727552" data-phone-link>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z" fill="currentColor"/></svg>
+              <span data-t="callBtn">Позвонить</span>
+            </a>
+            <a class="btn btn--light" href="https://www.instagram.com/queen_style_chisinau/" target="_blank" rel="noopener" data-instagram-link>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0 8.2a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4zM17.3 5.5a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4zM12 3.8c2.7 0 3 0 4 .06 2.7.12 4 1.4 4.1 4.1.05 1 .06 1.4.06 4s0 3-.06 4c-.12 2.7-1.4 4-4.1 4.1-1 .05-1.4.06-4 .06s-3 0-4-.06c-2.7-.12-4-1.4-4.1-4.1C3.8 15 3.8 14.7 3.8 12s0-3 .06-4C4 5.3 5.3 4 8 3.9c1-.05 1.3-.06 4-.06zM12 2C9.3 2 8.9 2 7.9 2.06 4.3 2.2 2.2 4.3 2.06 7.9 2 8.9 2 9.3 2 12s0 3.1.06 4.1c.16 3.6 2.2 5.6 5.8 5.8 1 .05 1.4.06 4.1.06s3.1 0 4.1-.06c3.6-.16 5.6-2.2 5.8-5.8.05-1 .06-1.4.06-4.1s0-3.1-.06-4.1C21.8 4.3 19.7 2.2 16.1 2.06 15.1 2 14.7 2 12 2z" fill="currentColor"/></svg>
+              <span>Instagram</span>
+            </a>
+            <a class="btn btn--light" href="https://www.facebook.com/share/1LSP5N2mom/" target="_blank" rel="noopener" data-facebook-link>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 10-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0022 12z" fill="currentColor"/></svg>
+              <span>Facebook</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Netlify Forms: атрибут data-netlify="true" + скрытое поле form-name -->
+        <form class="booking__form" id="bookingForm" name="booking" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+          <input type="hidden" name="form-name" value="booking">
+          <input type="hidden" name="language" id="formLang" value="ru">
+          <p class="hidden-field"><label>Не заполняйте: <input name="bot-field"></label></p>
+
+          <div class="field">
+            <label for="fName" data-t="formName">Ваше имя</label>
+            <input id="fName" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="fPhone" data-t="formPhone">Телефон</label>
+            <input id="fPhone" name="phone" type="tel" autocomplete="tel" placeholder="+373 ..." required>
+          </div>
+          <div class="field field--full">
+            <label for="fService" data-t="formService">Услуга</label>
+            <select id="fService" name="service">
+              <option value="">Выберите услугу</option>
+            </select>
+          </div>
+          <div class="field field--full">
+            <label for="fMaster" data-t="formMaster">Мастер</label>
+            <select id="fMaster" name="master">
+              <option value="">Любой свободный мастер</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fDate" data-t="formDate">Дата</label>
+            <input id="fDate" name="date" type="date">
+          </div>
+          <div class="field">
+            <label for="fTime" data-t="formTime">Время</label>
+            <select id="fTime" name="time">
+              <option value="">—</option>
+            </select>
+          </div>
+          <div class="field field--full">
+            <label for="fComment" data-t="formComment">Комментарий (необязательно)</label>
+            <textarea id="fComment" name="comment" rows="3"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--block" id="formSubmit" data-t="formSubmit">Отправить заявку</button>
+          <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== Контакты ===== -->
+    <section class="section" id="contacts">
+      <div class="container contacts">
+        <div class="contacts__info">
+          <h2 class="section__title section__title--left" data-t="contactsTitle">Контакты</h2>
+          <dl class="contacts__list">
+            <div>
+              <dt data-t="contactsAddressLabel">Адрес</dt>
+              <dd data-t="address">str. Pandurilor 42, MD-2002, Кишинёв</dd>
+            </div>
+            <div>
+              <dt data-t="contactsHoursLabel">График работы</dt>
+              <dd data-t="hoursText">Ежедневно 10:00–20:00</dd>
+            </div>
+            <div>
+              <dt data-t="contactsPhoneLabel">Телефон</dt>
+              <dd><a href="tel:+37379727552" data-phone-link data-setting="phone">+373 79 727 552</a></dd>
+            </div>
+            <div>
+              <dt data-t="contactsSocialLabel">Соцсети</dt>
+              <dd class="contacts__social">
+                <a href="https://www.instagram.com/queen_style_chisinau/" target="_blank" rel="noopener" data-instagram-link data-setting="instagramHandle">@queen_style_chisinau</a>
+                <a href="https://www.facebook.com/share/1LSP5N2mom/" target="_blank" rel="noopener" data-facebook-link>Facebook: <span data-setting="facebookName">Queen Style</span></a>
+              </dd>
+            </div>
+          </dl>
+          <a class="btn btn--ghost" id="routeLink" href="https://www.google.com/maps/dir/?api=1&destination=str.+Pandurilor+42,+Chi%C8%99in%C4%83u" target="_blank" rel="noopener" data-t="routeBtn">Построить маршрут</a>
+        </div>
+        <div class="contacts__map">
+          <iframe id="mapFrame" title="Queen Style — Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=str.+Pandurilor+42,+Chi%C8%99in%C4%83u,+MD-2002&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <div class="logo logo--footer">
+          <svg class="logo__crown" viewBox="0 0 48 32" aria-hidden="true"><path d="M4 28L1 6l11 8 12-13 12 13 11-8-3 22z" fill="currentColor"/></svg>
+          <span class="logo__text" data-setting="salonName">Queen Style</span>
+        </div>
+        <p data-t="footerText">Салон маникюра и педикюра в Кишинёве</p>
+      </div>
+      <p class="footer__copy">© <span id="year"></span> <span data-setting="salonName">Queen Style</span> · <span data-t="address">str. Pandurilor 42, MD-2002, Кишинёв</span></p>
+    </div>
+  </footer>
+
+  <!-- Плавающая кнопка звонка на мобильных -->
+  <a class="fab-call" href="tel:+37379727552" data-phone-link aria-label="Call">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z" fill="currentColor"/></svg>
+  </a>
+
+  <script src="app.js" defer></script>
+  <script>
+    // Перенаправление после входа по ссылке-приглашению Netlify Identity
+    window.addEventListener('load', function () {
+      if (window.netlifyIdentity) {
+        window.netlifyIdentity.on('init', function (user) {
+          if (!user) {
+            window.netlifyIdentity.on('login', function () { document.location.href = '/admin/'; });
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>

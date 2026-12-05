@@ -1,0 +1,800 @@
+{
+  "settings": {
+    "salonName": "Queen Style",
+    "defaultLang": "ru",
+    "phone": "+373 79 727 552",
+    "phoneRaw": "+37379727552",
+    "instagramHandle": "@queen_style_chisinau",
+    "instagramUrl": "https://www.instagram.com/queen_style_chisinau/",
+    "facebookName": "Queen Style",
+    "facebookUrl": "https://www.facebook.com/share/1LSP5N2mom/",
+    "openTime": "10:00",
+    "closeTime": "20:00",
+    "timeStepMinutes": 30,
+    "mapQuery": "str. Pandurilor 42, Chișinău, MD-2002, Moldova",
+    "heroImage": "/images/uploads/work-5.jpg",
+    "coursesName": "Laura Sevciuk",
+    "coursesHandle": "@laura_sevciuk",
+    "coursesUrl": "https://www.instagram.com/laura_sevciuk/"
+  },
+  "ru": {
+    "metaTitle": "Queen Style — маникюр и педикюр в Кишинёве",
+    "metaDescription": "Салон маникюра и педикюра Queen Style в Кишинёве: гель-лак, наращивание, педикюр, мужской маникюр и дизайн. Ежедневно 10:00–20:00, str. Pandurilor 42.",
+    "navServices": "Прайс",
+    "navMasters": "Мастера",
+    "navBooking": "Запись",
+    "navContacts": "Контакты",
+    "navCourses": "Курсы",
+    "address": "str. Pandurilor 42, MD-2002, Кишинёв",
+    "hoursText": "Ежедневно 10:00–20:00",
+    "openNow": "Сейчас открыто",
+    "closedNow": "Сейчас закрыто",
+    "heroBadge": "Ногтевая студия в Кишинёве",
+    "heroTitle": "Ухоженные руки — королевский стиль",
+    "heroSubtitle": "Маникюр, педикюр, наращивание и дизайн ногтей. Стерильные инструменты, профессиональные материалы и мастера, которым доверяют.",
+    "heroCta": "Записаться онлайн",
+    "heroPriceCta": "Смотреть прайс",
+    "advantagesTitle": "Почему выбирают Queen Style",
+    "advantages": [
+      {
+        "icon": "shield",
+        "title": "Стерильность",
+        "text": "Инструменты проходят многоэтапную обработку и стерилизацию; крафт-пакет вскрывается при вас."
+      },
+      {
+        "icon": "gem",
+        "title": "Профессиональные материалы",
+        "text": "Работаем на проверенных брендах — покрытие держится 3–4 недели без сколов."
+      },
+      {
+        "icon": "clock",
+        "title": "Каждый день 10:00–20:00",
+        "text": "Без выходных: легко подобрать удобное время до или после работы."
+      },
+      {
+        "icon": "heart",
+        "title": "Уютная атмосфера",
+        "text": "Чай или кофе, спокойная музыка и внимание к каждой детали."
+      }
+    ],
+    "priceTitle": "Услуги и цены",
+    "priceSubtitle": "Нажмите на услугу — она сразу подставится в форму записи.",
+    "priceNote": "Цены указаны в молдавских леях (MDL). Где указан диапазон, итоговая стоимость зависит от длины, сложности и количества ногтей.",
+    "currency": "MDL",
+    "durHour": "ч",
+    "durMin": "мин",
+    "bookThis": "Записаться",
+    "mastersTitle": "Наши мастера",
+    "mastersSubtitle": "Внимательные, аккуратные и влюблённые в своё дело.",
+    "galleryTitle": "Наши работы",
+    "coursesBadge": "Обучение",
+    "coursesTitle": "Курсы маникюра",
+    "coursesText": "Владелица сети Queen Style Laura Sevciuk проводит курсы по маникюру. Программа, ближайшие даты и стоимость обучения — в её Instagram.",
+    "coursesBtn": "Узнать о курсах",
+    "bookingTitle": "Онлайн-запись",
+    "bookingSubtitle": "Оставьте заявку — администратор перезвонит и подтвердит время. Или запишитесь сразу по телефону.",
+    "formName": "Ваше имя",
+    "formPhone": "Телефон",
+    "formService": "Услуга",
+    "formServicePlaceholder": "Выберите услугу",
+    "formMaster": "Мастер",
+    "formAnyMaster": "Любой свободный мастер",
+    "formDate": "Дата",
+    "formTime": "Время",
+    "formComment": "Комментарий (необязательно)",
+    "formSubmit": "Отправить заявку",
+    "formSending": "Отправляем…",
+    "formSuccess": "Спасибо! Заявка отправлена. Мы свяжемся с вами в ближайшее время для подтверждения.",
+    "formError": "Не удалось отправить заявку. Пожалуйста, позвоните нам или напишите в Instagram.",
+    "formRequired": "Пожалуйста, укажите имя и телефон.",
+    "orContact": "или свяжитесь с нами напрямую",
+    "callBtn": "Позвонить",
+    "contactsTitle": "Контакты",
+    "contactsAddressLabel": "Адрес",
+    "contactsHoursLabel": "График работы",
+    "contactsPhoneLabel": "Телефон",
+    "contactsSocialLabel": "Соцсети",
+    "routeBtn": "Построить маршрут",
+    "footerText": "Салон маникюра и педикюра в Кишинёве"
+  },
+  "ro": {
+    "metaTitle": "Queen Style — manichiură și pedichiură în Chișinău",
+    "metaDescription": "Salonul de manichiură și pedichiură Queen Style din Chișinău: gel-lac, extensii, pedichiură, manichiură bărbătească și design. Zilnic 10:00–20:00, str. Pandurilor 42.",
+    "navServices": "Prețuri",
+    "navMasters": "Meșteri",
+    "navBooking": "Programare",
+    "navContacts": "Contacte",
+    "navCourses": "Cursuri",
+    "address": "str. Pandurilor 42, MD-2002, Chișinău",
+    "hoursText": "Zilnic 10:00–20:00",
+    "openNow": "Deschis acum",
+    "closedNow": "Închis acum",
+    "heroBadge": "Studio de unghii în Chișinău",
+    "heroTitle": "Mâini îngrijite — stil de regină",
+    "heroSubtitle": "Manichiură, pedichiură, extensii și design de unghii. Instrumente sterile, materiale profesionale și meștere în care poți avea încredere.",
+    "heroCta": "Programează-te online",
+    "heroPriceCta": "Vezi prețurile",
+    "advantagesTitle": "De ce să alegi Queen Style",
+    "advantages": [
+      {
+        "icon": "shield",
+        "title": "Sterilitate",
+        "text": "Instrumentele trec prin prelucrare și sterilizare în mai multe etape; pachetul kraft se deschide în fața ta."
+      },
+      {
+        "icon": "gem",
+        "title": "Materiale profesionale",
+        "text": "Lucrăm cu branduri verificate — acoperirea rezistă 3–4 săptămâni fără ciobiri."
+      },
+      {
+        "icon": "clock",
+        "title": "Zilnic 10:00–20:00",
+        "text": "Fără zile libere: îți găsești ușor o oră comodă înainte sau după serviciu."
+      },
+      {
+        "icon": "heart",
+        "title": "Atmosferă plăcută",
+        "text": "Ceai sau cafea, muzică liniștită și atenție la fiecare detaliu."
+      }
+    ],
+    "priceTitle": "Servicii și prețuri",
+    "priceSubtitle": "Apasă pe un serviciu — acesta va fi adăugat automat în formularul de programare.",
+    "priceNote": "Prețurile sunt indicate în lei moldovenești (MDL). Acolo unde este indicat un interval, prețul final depinde de lungime, complexitate și numărul unghiilor.",
+    "currency": "MDL",
+    "durHour": "h",
+    "durMin": "min",
+    "bookThis": "Programează-te",
+    "mastersTitle": "Meșterii noștri",
+    "mastersSubtitle": "Atente, precise și îndrăgostite de ceea ce fac.",
+    "galleryTitle": "Lucrările noastre",
+    "coursesBadge": "Instruire",
+    "coursesTitle": "Cursuri de manichiură",
+    "coursesText": "Proprietara rețelei Queen Style, Laura Sevciuk, predă cursuri de manichiură. Programul, datele apropiate și prețul cursurilor — pe Instagram-ul ei.",
+    "coursesBtn": "Află despre cursuri",
+    "bookingTitle": "Programare online",
+    "bookingSubtitle": "Lasă o cerere — administratorul te va suna pentru a confirma ora. Sau programează-te direct la telefon.",
+    "formName": "Numele tău",
+    "formPhone": "Telefon",
+    "formService": "Serviciu",
+    "formServicePlaceholder": "Alege serviciul",
+    "formMaster": "Meșter",
+    "formAnyMaster": "Orice meșter disponibil",
+    "formDate": "Data",
+    "formTime": "Ora",
+    "formComment": "Comentariu (opțional)",
+    "formSubmit": "Trimite cererea",
+    "formSending": "Se trimite…",
+    "formSuccess": "Mulțumim! Cererea a fost trimisă. Te vom contacta în curând pentru confirmare.",
+    "formError": "Cererea nu a putut fi trimisă. Te rugăm să ne suni sau să ne scrii pe Instagram.",
+    "formRequired": "Te rugăm să indici numele și telefonul.",
+    "orContact": "sau contactează-ne direct",
+    "callBtn": "Sună",
+    "contactsTitle": "Contacte",
+    "contactsAddressLabel": "Adresa",
+    "contactsHoursLabel": "Program",
+    "contactsPhoneLabel": "Telefon",
+    "contactsSocialLabel": "Rețele sociale",
+    "routeBtn": "Construiește traseul",
+    "footerText": "Salon de manichiură și pedichiură în Chișinău"
+  },
+  "masters": [
+    {
+      "name_ru": "Аня",
+      "name_ro": "Ania",
+      "role_ru": "Мастер маникюра и наращивания",
+      "role_ro": "Meșter manichiură și extensii",
+      "bio_ru": "Аккуратная архитектура ногтя, сложный дизайн и идеальные блики.",
+      "bio_ro": "Arhitectură precisă a unghiei, design complex și luciu perfect.",
+      "photo": ""
+    },
+    {
+      "name_ru": "Яна",
+      "name_ro": "Iana",
+      "role_ru": "Мастер маникюра и педикюра",
+      "role_ro": "Meșter manichiură și pedichiură",
+      "bio_ru": "Бережный аппаратный педикюр, стойкое покрытие и нюдовая классика.",
+      "bio_ro": "Pedichiură hardware delicată, acoperire rezistentă și nuanțe nude clasice.",
+      "photo": ""
+    }
+  ],
+  "categories": [
+    {
+      "id": "gel",
+      "title_ru": "Гель-лак и маникюр",
+      "title_ro": "Gel-lac și manichiură",
+      "note_ru": "Покрытие гель-лаком (shellac). Размер — длина ногтя.",
+      "note_ro": "Acoperire cu gel-lac (shellac). Mărimea — lungimea unghiei.",
+      "services": [
+        {
+          "name_ru": "Маникюр (без покрытия)",
+          "name_ro": "Manichiură (fără acoperire)",
+          "duration": 60,
+          "price": 250,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Маникюр + гель-лак (1–2 размер)",
+          "name_ro": "Manichiură + gel-lac (mărimea 1–2)",
+          "duration": 90,
+          "price": 400,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Японский маникюр (гигиенический + полировка)",
+          "name_ro": "Manichiură japoneză (igienică + lustruire)",
+          "duration": 90,
+          "price": 350,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Снятие + маникюр",
+          "name_ro": "Îndepărtare + manichiură",
+          "duration": 60,
+          "price": 300,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Снятие",
+          "name_ro": "Îndepărtare gel-lac",
+          "duration": 30,
+          "price": 100,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Починка 1 ногтя (при процедуре)",
+          "name_ro": "Reparare 1 unghie (în timpul procedurii)",
+          "duration": 10,
+          "price": 20,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Починка 1 ногтя (вне процедуры)",
+          "name_ro": "Reparare 1 unghie (separat)",
+          "duration": 15,
+          "price": 50,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "SPA-уход (пилинг + парафинотерапия)",
+          "name_ro": "Îngrijire SPA (peeling + parafinoterapie)",
+          "duration": 20,
+          "price": 100,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        }
+      ]
+    },
+    {
+      "id": "strengthening",
+      "title_ru": "Укрепление и коррекция",
+      "title_ro": "Întărire și corecție",
+      "note_ru": "Гель (жёсткий материал). Размер — длина ногтя.",
+      "note_ro": "Gel (material dur). Mărimea — lungimea unghiei.",
+      "services": [
+        {
+          "name_ru": "Маникюр + коррекция, 1 размер",
+          "name_ro": "Manichiură + corecție, mărimea 1",
+          "duration": 120,
+          "price": 430,
+          "price_max": 530,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Маникюр + коррекция, 2 размер",
+          "name_ro": "Manichiură + corecție, mărimea 2",
+          "duration": 120,
+          "price": 480,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Маникюр + коррекция, 3 размер",
+          "name_ro": "Manichiură + corecție, mărimea 3",
+          "duration": 150,
+          "price": 530,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Маникюр + коррекция, 4 размер",
+          "name_ro": "Manichiură + corecție, mărimea 4",
+          "duration": 150,
+          "price": 580,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Маникюр + коррекция, 5 размер",
+          "name_ro": "Manichiură + corecție, mărimea 5",
+          "duration": 180,
+          "price": 630,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Маникюр + коррекция, 6 размер",
+          "name_ro": "Manichiură + corecție, mărimea 6",
+          "duration": 180,
+          "price": 680,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Восстановление архитектуры / поднятие ногтей",
+          "name_ro": "Restabilirea arhitecturii / ridicarea unghiilor",
+          "duration": 30,
+          "price": 100,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Починка 1 ногтя (вне процедуры)",
+          "name_ro": "Reparare 1 unghie (separat)",
+          "duration": 20,
+          "price": 50,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Починка от 3 ногтей (во время маникюра)",
+          "name_ro": "Reparare de la 3 unghii (în timpul manichiurii)",
+          "duration": 15,
+          "price": 50,
+          "price_max": 100,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "SPA-уход (пилинг + парафинотерапия)",
+          "name_ro": "Îngrijire SPA (peeling + parafinoterapie)",
+          "duration": 15,
+          "price": 100,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        }
+      ]
+    },
+    {
+      "id": "extension",
+      "title_ru": "Наращивание гелем",
+      "title_ro": "Extensii cu gel",
+      "note_ru": "Цена включает маникюр. Размер — длина ногтя.",
+      "note_ro": "Prețul include manichiura. Mărimea — lungimea unghiei.",
+      "services": [
+        {
+          "name_ru": "Маникюр + наращивание, 1 размер",
+          "name_ro": "Manichiură + extensie, mărimea 1",
+          "duration": 120,
+          "price": 480,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Маникюр + наращивание, 2 размер",
+          "name_ro": "Manichiură + extensie, mărimea 2",
+          "duration": 120,
+          "price": 530,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Маникюр + наращивание, 3 размер",
+          "name_ro": "Manichiură + extensie, mărimea 3",
+          "duration": 150,
+          "price": 580,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Маникюр + наращивание, 4 размер",
+          "name_ro": "Manichiură + extensie, mărimea 4",
+          "duration": 150,
+          "price": 630,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Маникюр + наращивание, 5 размер",
+          "name_ro": "Manichiură + extensie, mărimea 5",
+          "duration": 150,
+          "price": 680,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Маникюр + наращивание, 6 размер",
+          "name_ro": "Manichiură + extensie, mărimea 6",
+          "duration": 150,
+          "price": 730,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        }
+      ]
+    },
+    {
+      "id": "pedicure",
+      "title_ru": "Педикюр",
+      "title_ro": "Pedichiură",
+      "note_ru": "",
+      "note_ro": "",
+      "services": [
+        {
+          "name_ru": "Педикюр DELUXE (чистка + гель + SPA)",
+          "name_ro": "Pedichiură DELUXE (curățare + gel + SPA)",
+          "duration": 120,
+          "price": 550,
+          "price_max": 0,
+          "note_ru": "Чистка кутикулы + чистка пяточек + покрытие гель-лаком + SPA-программа (пилинг + парафинотерапия)",
+          "note_ro": "Curățarea cuticulei + curățarea călcâielor + gel-lac + program SPA (peeling + parafinoterapie)"
+        },
+        {
+          "name_ru": "Педикюр DELUXE (без покрытия)",
+          "name_ro": "Pedichiură DELUXE (fără acoperire)",
+          "duration": 75,
+          "price": 450,
+          "price_max": 0,
+          "note_ru": "Чистка кутикулы + чистка пяточек + SPA-программа (пилинг + парафинотерапия)",
+          "note_ro": "Curățarea cuticulei + curățarea călcâielor + program SPA (peeling + parafinoterapie)"
+        },
+        {
+          "name_ru": "Комплексный педикюр + покрытие гель-лаком",
+          "name_ro": "Pedichiură complexă + gel-lac",
+          "duration": 90,
+          "price": 450,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Комплексный педикюр (без покрытия)",
+          "name_ro": "Pedichiură complexă (fără acoperire)",
+          "duration": 60,
+          "price": 350,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Чистка пальчиков + покрытие гель-лаком",
+          "name_ro": "Curățarea degetelor + gel-lac",
+          "duration": 90,
+          "price": 400,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Чистка пальчиков (без покрытия)",
+          "name_ro": "Curățarea degetelor (fără acoperire)",
+          "duration": 30,
+          "price": 250,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Чистка пяточек SMART-дисками",
+          "name_ro": "Curățarea călcâielor cu discuri SMART",
+          "duration": 20,
+          "price": 150,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Натоптыши / мозоли / трещины",
+          "name_ro": "Bătături / calusuri / fisuri",
+          "duration": 20,
+          "price": 100,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Снятие + чистка кутикулы (без покрытия и без пяточек)",
+          "name_ro": "Îndepărtare + curățarea cuticulei (fără acoperire și călcâie)",
+          "duration": 30,
+          "price": 300,
+          "price_max": 0,
+          "note_ru": "Снятие гель-лака, чистка кутикулы",
+          "note_ro": "Îndepărtarea gel-lacului, curățarea cuticulei"
+        },
+        {
+          "name_ru": "Снятие + комплексный педикюр (без покрытия)",
+          "name_ro": "Îndepărtare + pedichiură complexă (fără acoperire)",
+          "duration": 60,
+          "price": 400,
+          "price_max": 0,
+          "note_ru": "Снятие гель-лака, чистка кутикулы и чистка пяточек",
+          "note_ro": "Îndepărtarea gel-lacului, curățarea cuticulei și a călcâielor"
+        },
+        {
+          "name_ru": "Снятие (без последующего педикюра)",
+          "name_ro": "Îndepărtare (fără pedichiură ulterioară)",
+          "duration": 20,
+          "price": 100,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "SPA-уход (пилинг + холодный парафин)",
+          "name_ro": "Îngrijire SPA (peeling + parafină rece)",
+          "duration": 15,
+          "price": 100,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        }
+      ]
+    },
+    {
+      "id": "men",
+      "title_ru": "Для мужчин",
+      "title_ro": "Pentru bărbați",
+      "note_ru": "",
+      "note_ro": "",
+      "services": [
+        {
+          "name_ru": "Мужской маникюр",
+          "name_ro": "Manichiură bărbătească",
+          "duration": 60,
+          "price": 250,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Мужской комплексный педикюр",
+          "name_ro": "Pedichiură complexă bărbătească",
+          "duration": 60,
+          "price": 400,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Мужская чистка пальцев ног",
+          "name_ro": "Curățarea degetelor de la picioare (bărbați)",
+          "duration": 40,
+          "price": 250,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Мужская чистка пяток",
+          "name_ro": "Curățarea călcâielor (bărbați)",
+          "duration": 30,
+          "price": 150,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        }
+      ]
+    },
+    {
+      "id": "four-hands",
+      "title_ru": "Услуга в 4 руки",
+      "title_ro": "Serviciu în 4 mâini",
+      "note_ru": "Два мастера работают одновременно: маникюр и педикюр за один визит.",
+      "note_ro": "Două meștere lucrează simultan: manichiură și pedichiură într-o singură vizită.",
+      "services": [
+        {
+          "name_ru": "Маникюр + педикюр (без покрытия)",
+          "name_ro": "Manichiură + pedichiură (fără acoperire)",
+          "duration": 60,
+          "price": 600,
+          "price_max": 0,
+          "note_ru": "2 услуги",
+          "note_ro": "2 servicii"
+        },
+        {
+          "name_ru": "Маникюр + педикюр (с покрытием)",
+          "name_ro": "Manichiură + pedichiură (cu acoperire)",
+          "duration": 120,
+          "price": 880,
+          "price_max": 980,
+          "note_ru": "2 услуги",
+          "note_ro": "2 servicii"
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "title_ru": "Дизайн и доп. услуги",
+      "title_ro": "Design și servicii extra",
+      "note_ru": "Стоимость дизайна зависит от сложности и количества ногтей.",
+      "note_ro": "Prețul designului depinde de complexitate și de numărul unghiilor.",
+      "services": [
+        {
+          "name_ru": "Френч",
+          "name_ro": "French",
+          "duration": 30,
+          "price": 70,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Втирка",
+          "name_ro": "Pudră cu efect oglindă",
+          "duration": 30,
+          "price": 50,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Перелив блёстками",
+          "name_ro": "Gradient cu sclipici",
+          "duration": 30,
+          "price": 50,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Бархатные ногти (акриловая пудра)",
+          "name_ro": "Unghii catifelate (pudră acrilică)",
+          "duration": 0,
+          "price": 50,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Аэрограф (1 ноготь)",
+          "name_ro": "Aerograf (1 unghie)",
+          "duration": 20,
+          "price": 20,
+          "price_max": 100,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Аэрограф (все ногти)",
+          "name_ro": "Aerograf (toate unghiile)",
+          "duration": 60,
+          "price": 100,
+          "price_max": 300,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Дизайн — фольга",
+          "name_ro": "Design — folie",
+          "duration": 10,
+          "price": 10,
+          "price_max": 50,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Дизайн — стикер / слайдер",
+          "name_ro": "Design — sticker / slider",
+          "duration": 10,
+          "price": 10,
+          "price_max": 100,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Дизайн — сахарные ногти",
+          "name_ro": "Design — unghii „zahăr”",
+          "duration": 10,
+          "price": 10,
+          "price_max": 50,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Дизайн — простые рисунки",
+          "name_ro": "Design — desene simple",
+          "duration": 10,
+          "price": 10,
+          "price_max": 100,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Дизайн — Art Design (ручная роспись)",
+          "name_ro": "Design — Art Design (pictură manuală)",
+          "duration": 30,
+          "price": 30,
+          "price_max": 200,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Дизайн — стразы, блёстки",
+          "name_ro": "Design — strasuri, sclipici",
+          "duration": 10,
+          "price": 10,
+          "price_max": 50,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "Дизайн — сухоцветы",
+          "name_ro": "Design — flori uscate",
+          "duration": 15,
+          "price": 20,
+          "price_max": 200,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "SPA (пилинг + парафинотерапия)",
+          "name_ro": "SPA (peeling + parafinoterapie)",
+          "duration": 15,
+          "price": 100,
+          "price_max": 0,
+          "note_ru": "",
+          "note_ro": ""
+        },
+        {
+          "name_ru": "SPA-процедура: парафинотерапия",
+          "name_ro": "Procedură SPA: parafinoterapie",
+          "duration": 10,
+          "price": 10,
+          "price_max": 100,
+          "note_ru": "",
+          "note_ro": ""
+        }
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "image": "/images/uploads/work-1.jpg",
+      "caption_ru": "Нюд с шоколадными волнами и золотом",
+      "caption_ro": "Nude cu valuri ciocolatii și auriu"
+    },
+    {
+      "image": "/images/uploads/work-2.jpg",
+      "caption_ru": "Нежно-розовый на коротких ногтях",
+      "caption_ro": "Roz delicat pe unghii scurte"
+    },
+    {
+      "image": "/images/uploads/work-3.jpg",
+      "caption_ru": "Молочный нюд с сахарным дизайном",
+      "caption_ro": "Nude lăptos cu design „zahăr”"
+    },
+    {
+      "image": "/images/uploads/work-4.jpg",
+      "caption_ru": "Синий мрамор и золотая фольга",
+      "caption_ro": "Marmură albastră și folie aurie"
+    }
+  ]
+}

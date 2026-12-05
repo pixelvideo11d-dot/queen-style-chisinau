@@ -1,0 +1,201 @@
+# =========================================================
+# Decap CMS — панель управления сайтом Queen Style
+# Вход: https://ВАШ-САЙТ.netlify.app/admin
+# Все изменения сохраняются в content.json в репозитории GitHub,
+# Netlify автоматически публикует сайт заново (~1 минута).
+# =========================================================
+
+backend:
+  name: git-gateway
+  branch: main            # если основная ветка называется master — поменяйте здесь
+
+# Позволяет редактировать локально: npx decap-server (необязательно)
+local_backend: true
+
+locale: ru
+
+# Куда сохраняются загруженные фото
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: site
+    label: "Сайт Queen Style"
+    editor:
+      preview: false
+    files:
+      - name: content
+        label: "Весь контент сайта (цены, мастера, тексты, контакты)"
+        file: "content.json"
+        format: json
+        fields:
+
+          # ---------- 1. Прайс ----------
+          - label: "💅 Прайс: категории и услуги"
+            name: categories
+            widget: list
+            collapsed: true
+            summary: "{{fields.title_ru}} / {{fields.title_ro}}"
+            fields:
+              - { label: "ID категории (латиницей, без пробелов)", name: id, widget: string }
+              - { label: "Название (RU)", name: title_ru, widget: string }
+              - { label: "Название (RO)", name: title_ro, widget: string }
+              - { label: "Примечание к категории (RU)", name: note_ru, widget: text, required: false }
+              - { label: "Примечание к категории (RO)", name: note_ro, widget: text, required: false }
+              - label: "Услуги"
+                name: services
+                widget: list
+                collapsed: true
+                summary: "{{fields.name_ru}} — {{fields.price}} MDL"
+                fields:
+                  - { label: "Название (RU)", name: name_ru, widget: string }
+                  - { label: "Название (RO)", name: name_ro, widget: string }
+                  - { label: "Длительность, минут (0 — не показывать)", name: duration, widget: number, value_type: int, min: 0, default: 60, required: false }
+                  - { label: "Цена, MDL", name: price, widget: number, value_type: int, min: 0 }
+                  - { label: "Цена «до», MDL (для диапазона; 0 — одна цена)", name: price_max, widget: number, value_type: int, min: 0, default: 0, required: false }
+                  - { label: "Примечание (RU)", name: note_ru, widget: string, required: false }
+                  - { label: "Примечание (RO)", name: note_ro, widget: string, required: false }
+
+          # ---------- 2. Мастера ----------
+          - label: "👩‍🎨 Мастера"
+            name: masters
+            widget: list
+            collapsed: true
+            summary: "{{fields.name_ru}} — {{fields.role_ru}}"
+            fields:
+              - { label: "Имя (RU)", name: name_ru, widget: string }
+              - { label: "Имя (RO)", name: name_ro, widget: string }
+              - { label: "Специализация (RU)", name: role_ru, widget: string }
+              - { label: "Specializare (RO)", name: role_ro, widget: string }
+              - { label: "О мастере (RU)", name: bio_ru, widget: text, required: false }
+              - { label: "Despre meșter (RO)", name: bio_ro, widget: text, required: false }
+              - { label: "Фото (квадратное, от 600×600)", name: photo, widget: image, required: false }
+
+          # ---------- 3. Контакты и настройки ----------
+          - label: "📍 Контакты и настройки"
+            name: settings
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Название салона", name: salonName, widget: string }
+              - label: "Язык по умолчанию"
+                name: defaultLang
+                widget: select
+                options:
+                  - { label: "Русский", value: "ru" }
+                  - { label: "Română", value: "ro" }
+              - { label: "Телефон (как показывать)", name: phone, widget: string, hint: "Например: +373 79 727 552" }
+              - { label: "Телефон для звонка (без пробелов)", name: phoneRaw, widget: string, hint: "Например: +37379727552" }
+              - { label: "Instagram — имя", name: instagramHandle, widget: string }
+              - { label: "Instagram — ссылка", name: instagramUrl, widget: string }
+              - { label: "Facebook — название", name: facebookName, widget: string }
+              - { label: "Facebook — ссылка на страницу", name: facebookUrl, widget: string }
+              - { label: "Открытие (ЧЧ:ММ)", name: openTime, widget: string, pattern: ['^([01]\d|2[0-3]):[0-5]\d$', "Формат ЧЧ:ММ, например 10:00"] }
+              - { label: "Закрытие (ЧЧ:ММ)", name: closeTime, widget: string, pattern: ['^([01]\d|2[0-3]):[0-5]\d$', "Формат ЧЧ:ММ, например 20:00"] }
+              - { label: "Шаг времени в форме записи (минут)", name: timeStepMinutes, widget: number, value_type: int, min: 15, default: 30 }
+              - { label: "Адрес для Google Maps", name: mapQuery, widget: string }
+              - { label: "Курсы: имя преподавателя", name: coursesName, widget: string }
+              - { label: "Курсы: Instagram — имя", name: coursesHandle, widget: string }
+              - { label: "Курсы: ссылка (Instagram)", name: coursesUrl, widget: string }
+              - { label: "Фото для главного блока (необязательно)", name: heroImage, widget: image, required: false }
+
+          # ---------- 4. Тексты ----------
+          - label: "🇷🇺 Тексты сайта — русский"
+            name: ru
+            widget: object
+            collapsed: true
+            # YAML-якорь &lang_fields: тот же набор полей используется для RO ниже
+            fields: &lang_fields
+              - { label: "Заголовок вкладки браузера (SEO)", name: metaTitle, widget: string }
+              - { label: "Описание для поисковиков (SEO)", name: metaDescription, widget: text }
+              - { label: "Меню: Прайс", name: navServices, widget: string }
+              - { label: "Меню: Мастера", name: navMasters, widget: string }
+              - { label: "Меню: Запись", name: navBooking, widget: string }
+              - { label: "Меню: Контакты", name: navContacts, widget: string }
+              - { label: "Меню: Курсы", name: navCourses, widget: string }
+              - { label: "Адрес (как показывать на сайте)", name: address, widget: string }
+              - { label: "График (текст)", name: hoursText, widget: string }
+              - { label: "Статус «открыто»", name: openNow, widget: string }
+              - { label: "Статус «закрыто»", name: closedNow, widget: string }
+              - { label: "Hero: метка над заголовком", name: heroBadge, widget: string }
+              - { label: "Hero: главный заголовок", name: heroTitle, widget: string }
+              - { label: "Hero: подзаголовок", name: heroSubtitle, widget: text }
+              - { label: "Hero: кнопка записи", name: heroCta, widget: string }
+              - { label: "Hero: кнопка прайса", name: heroPriceCta, widget: string }
+              - { label: "Преимущества: заголовок", name: advantagesTitle, widget: string }
+              - label: "Преимущества"
+                name: advantages
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - label: "Иконка"
+                    name: icon
+                    widget: select
+                    default: "star"
+                    options:
+                      - { label: "Щит (стерильность)", value: "shield" }
+                      - { label: "Кристалл (материалы)", value: "gem" }
+                      - { label: "Часы (график)", value: "clock" }
+                      - { label: "Сердце (атмосфера)", value: "heart" }
+                      - { label: "Звезда", value: "star" }
+                      - { label: "Корона", value: "crown" }
+                      - { label: "Искра", value: "sparkle" }
+                  - { label: "Заголовок", name: title, widget: string }
+                  - { label: "Текст", name: text, widget: text }
+              - { label: "Прайс: заголовок", name: priceTitle, widget: string }
+              - { label: "Прайс: подзаголовок", name: priceSubtitle, widget: string }
+              - { label: "Прайс: примечание под таблицей", name: priceNote, widget: text }
+              - { label: "Валюта", name: currency, widget: string }
+              - { label: "Сокращение «час»", name: durHour, widget: string }
+              - { label: "Сокращение «минут»", name: durMin, widget: string }
+              - { label: "Кнопка «Записаться» у услуги/мастера", name: bookThis, widget: string }
+              - { label: "Мастера: заголовок", name: mastersTitle, widget: string }
+              - { label: "Мастера: подзаголовок", name: mastersSubtitle, widget: string }
+              - { label: "Галерея: заголовок", name: galleryTitle, widget: string }
+              - { label: "Курсы: метка", name: coursesBadge, widget: string }
+              - { label: "Курсы: заголовок", name: coursesTitle, widget: string }
+              - { label: "Курсы: текст", name: coursesText, widget: text }
+              - { label: "Курсы: кнопка", name: coursesBtn, widget: string }
+              - { label: "Запись: заголовок", name: bookingTitle, widget: string }
+              - { label: "Запись: подзаголовок", name: bookingSubtitle, widget: text }
+              - { label: "Форма: имя", name: formName, widget: string }
+              - { label: "Форма: телефон", name: formPhone, widget: string }
+              - { label: "Форма: услуга", name: formService, widget: string }
+              - { label: "Форма: «Выберите услугу»", name: formServicePlaceholder, widget: string }
+              - { label: "Форма: мастер", name: formMaster, widget: string }
+              - { label: "Форма: «Любой мастер»", name: formAnyMaster, widget: string }
+              - { label: "Форма: дата", name: formDate, widget: string }
+              - { label: "Форма: время", name: formTime, widget: string }
+              - { label: "Форма: комментарий", name: formComment, widget: string }
+              - { label: "Форма: кнопка отправки", name: formSubmit, widget: string }
+              - { label: "Форма: «Отправляем…»", name: formSending, widget: string }
+              - { label: "Форма: сообщение об успехе", name: formSuccess, widget: text }
+              - { label: "Форма: сообщение об ошибке", name: formError, widget: text }
+              - { label: "Форма: «укажите имя и телефон»", name: formRequired, widget: string }
+              - { label: "Текст «или свяжитесь напрямую»", name: orContact, widget: string }
+              - { label: "Кнопка «Позвонить»", name: callBtn, widget: string }
+              - { label: "Контакты: заголовок", name: contactsTitle, widget: string }
+              - { label: "Контакты: «Адрес»", name: contactsAddressLabel, widget: string }
+              - { label: "Контакты: «График работы»", name: contactsHoursLabel, widget: string }
+              - { label: "Контакты: «Телефон»", name: contactsPhoneLabel, widget: string }
+              - { label: "Контакты: «Соцсети»", name: contactsSocialLabel, widget: string }
+              - { label: "Кнопка «Построить маршрут»", name: routeBtn, widget: string }
+              - { label: "Текст в подвале", name: footerText, widget: string }
+
+          - label: "🇲🇩 Textele site-ului — română"
+            name: ro
+            widget: object
+            collapsed: true
+            fields: *lang_fields
+
+          # ---------- 5. Галерея ----------
+          - label: "📷 Галерея работ"
+            name: gallery
+            widget: list
+            collapsed: true
+            required: false
+            summary: "{{fields.caption_ru}}"
+            fields:
+              - { label: "Фото", name: image, widget: image }
+              - { label: "Подпись (RU)", name: caption_ru, widget: string, required: false }
+              - { label: "Descriere (RO)", name: caption_ro, widget: string, required: false }

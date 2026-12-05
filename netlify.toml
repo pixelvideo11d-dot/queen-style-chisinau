@@ -1,0 +1,14 @@
+# Статический сайт: сборка не нужна, публикуется корень репозитория
+[build]
+  publish = "."
+
+# content.json всегда проверяется на свежесть, чтобы правки из /admin были видны сразу
+[[headers]]
+  for = "/content.json"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
